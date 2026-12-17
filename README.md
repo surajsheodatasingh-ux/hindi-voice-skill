@@ -71,3 +71,5 @@ Everyone interested in improving Hindi voice skills is welcome to contribute.
 ---
 
 **Keep Practicing. Keep Improving. Speak with Confidence!**
+
+1. Basic Pronunciation and Clarity Exercises  2. Daily Mouth and Tongue Warm-ups, 3. Breath Control for Longer Sentences, 4. Tone and Modulation Practice 5. Speaking Daily Prompts in Hindi, 6. Short Story Narration Practice, 7. YouTube Voice-over Style Delivery, 8. Example Scripts
