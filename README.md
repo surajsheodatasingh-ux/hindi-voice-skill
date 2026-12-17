@@ -941,3 +941,134 @@ Pitch, tone, pace, pause और emphasis को अर्थ के अनुस
 - [ ] Self-assessment पूरा किया।
 - [ ] Baseline और final recording की तुलना की।
 
+# Weekly Voice Self-Assessment
+
+सप्ताह: ______  
+Recording link/file: ______
+
+हर श्रेणी को 1 से 5 अंक दें।
+
+| श्रेणी | अंक (1–5) | नोट्स |
+|---|---:|---|
+| Pronunciation | | |
+| Voice clarity | | |
+| Speaking pace | | |
+| Pauses and breathing | | |
+| Modulation | | |
+| Emotional expression | | |
+| Confidence | | |
+| Recording quality | | |
+
+## इस सप्ताह की समीक्षा
+- मेरी सबसे अच्छी बात:
+- मुझे सबसे अधिक कठिनाई:
+- अगले सप्ताह का एक लक्ष्य:
+- जिस अभ्यास को जारी रखूँगा/रखूँगी:
+
+## Feedback नियम
+एक बार में एक या दो قابلِ عمل सुधार चुनें। अपनी آواز کو دوسروں سے نہیں، اپنی پچھلی recording سے compare کریں۔
+# Daily Hindi Voice Practice Routine
+
+कुल समय: लगभग 30 मिनट। समय कम हो तो हर अभ्यास छोटा करें।
+
+| अभ्यास | समय |
+|---|---:|
+| आरामदायक warm-up और posture | 3 मिनट |
+| स्वर/व्यंजन या कठिन शब्द | 5 मिनट |
+| स्पष्ट पढ़ना | 5 मिनट |
+| साँस और pause planning | 4 मिनट |
+| Voice modulation | 5 मिनट |
+| बिना पढ़े बोलना | 5 मिनट |
+| Recording सुनना और notes | 3 मिनट |
+
+## नियम
+- दर्द, जलन या आवाज़ बैठने पर रुकें।
+- चिल्लाकर या गले पर दबाव डालकर अभ्यास न करें।
+- रोज़ एक छोटा लक्ष्य चुनें।
+- सप्ताह में कम से कम एक दिन हल्का अभ्यास या विश्राम रखें।
+# Hindi Voice Practice Scripts
+
+## 1. Self Introduction
+नमस्कार! मेरा नाम ______ है। मैं हिंदी में स्पष्ट और आत्मविश्वास से बोलना सीख रहा/रही हूँ। आज मैं अपने बारे में कुछ बातें साझा करना चाहता/चाहती हूँ।
+
+## 2. Clear Reading
+सुबह का समय शांत था। पक्षियों की आवाज़ सुनाई दे रही थी। हवा धीरे-धीरे चल रही थी और आसमान में हल्की धूप फैल रही थी।
+
+## 3. Documentary
+समुद्र की गहराइयों में कई ऐसे क्षेत्र हैं, जिनका अध्ययन करना आसान नहीं है। आधुनिक तकनीक की मदद से वैज्ञानिक इन क्षेत्रों के बारे में नई जानकारी जुटा रहे हैं।
+
+## 4. Suspense
+रात बिल्कुल शांत थी। अचानक दूर से एक आवाज़ सुनाई दी। सब लोग रुक गए। किसी को समझ नहीं आया कि वह आवाज़ कहाँ से आई थी।
+
+## 5. Educational Explainer
+किसी नई skill को सीखने के लिए नियमित अभ्यास, धैर्य और feedback जरूरी हैं। छोटे लक्ष्य तय करने से प्रगति को समझना आसान होता है।
+
+## 6. Emotional Dialogue
+“मैंने हार नहीं मानी, क्योंकि मुझे पता था कि एक और कोशिश सब कुछ बदल सकती है।”
+
+## Practice instructions
+हर script को पहले सामान्य ढंग से पढ़ें। फिर उद्देश्य के अनुसार pace और भाव चुनें। रिकॉर्डिंग सुनकर एक सुधार करें और दोबारा रिकॉर्ड करें।
+# 🎙️ Professional Hindi Voice Training
+
+एक practical course जो आपको स्पष्ट हिंदी बोलने, उच्चारण सुधारने, कहानी सुनाने और YouTube/documentary voice-over रिकॉर्ड करने में मदद करता है।
+
+**स्तर:** Beginner से Advanced  
+**भाषा:** हिंदी  
+**अभ्यास:** प्रतिदिन 30–60 मिनट  
+**मुख्य सिद्धांत:** पहले समझें, फिर बोलें, रिकॉर्ड करें, सुनें और सुधारें।
+
+## सीखने के परिणाम
+- हिंदी के स्वर, व्यंजन और मात्राएँ स्पष्ट बोलना।
+- शब्दों और वाक्यों का स्वाभाविक उच्चारण करना।
+- साँस, गति, विराम, pitch और tone नियंत्रित करना।
+- बातचीत, storytelling और narration करना।
+- साफ और संतुलित voice-over रिकॉर्ड करना।
+
+## Course Map
+
+| क्रम | पाठ | फ़ाइल |
+|---|---|---|
+| 1 | शुरुआत और Voice Baseline | [01-start-here.md](lessons/01-start-here.md) |
+| 2 | हिंदी उच्चारण | [02-pronunciation.md](lessons/02-pronunciation.md) |
+| 3 | स्पष्ट आवाज़ और articulation | [03-clarity.md](lessons/03-clarity.md) |
+| 4 | साँस और vocal control | [04-breath-control.md](lessons/04-breath-control.md) |
+| 5 | Voice modulation | [05-modulation.md](lessons/05-modulation.md) |
+| 6 | बोलने की fluency | [06-speaking-fluency.md](lessons/06-speaking-fluency.md) |
+| 7 | भाव और expression | [07-emotion.md](lessons/07-emotion.md) |
+| 8 | Storytelling और narration | [08-storytelling.md](lessons/08-storytelling.md) |
+| 9 | Professional voice-over | [09-voiceover.md](lessons/09-voiceover.md) |
+| 10 | Documentary narration | [10-documentary.md](lessons/10-documentary.md) |
+| 11 | Recording और editing workflow | [11-recording.md](lessons/11-recording.md) |
+| 12 | Final projects और assessment | [12-final-projects.md](lessons/12-final-projects.md) |
+
+## अभ्यास सामग्री
+- [Daily 30-minute routine](practice/daily-routine.md)
+- [Practice scripts](practice/scripts.md)
+- [Self-assessment rubric](practice/assessment.md)
+
+## कैसे पढ़ें
+1. पाठों को क्रम से पढ़ें।
+2. अभ्यास को आरामदायक आवाज़ में करें; गले पर ज़ोर न डालें।
+3. हर अभ्यास की रिकॉर्डिंग करें।
+4. रिकॉर्डिंग सुनकर एक या दो सुधार चुनें।
+5. सप्ताह के अंत में assessment भरें।
+
+## Progress Tracker
+
+- [ ] Module 1 — शुरुआत और baseline
+- [ ] Module 2 — उच्चारण
+- [ ] Module 3 — स्पष्टता
+- [ ] Module 4 — साँस और नियंत्रण
+- [ ] Module 5 — modulation
+- [ ] Module 6 — fluency
+- [ ] Module 7 — भाव
+- [ ] Module 8 — storytelling
+- [ ] Module 9 — voice-over
+- [ ] Module 10 — documentary
+- [ ] Module 11 — recording
+- [ ] Module 12 — final projects
+
+## सावधानी
+यह शैक्षिक अभ्यास सामग्री है, चिकित्सकीय सलाह नहीं। दर्द, लगातार खराश या आवाज़ बैठने पर अभ्यास रोकें और योग्य स्वास्थ्य विशेषज्ञ/voice professional से सलाह लें। ज़ोर लगाकर ऊँची या भारी आवाज़ निकालने की कोशिश न करें।
+
+**Practice consistently. Speak clearly. Tell the story.**
